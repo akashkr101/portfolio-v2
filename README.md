@@ -32,14 +32,18 @@ Build artifacts are written to `dist/`.
 
 ```bash
 docker build -t portfolio-v2:local .
-docker run --rm -p 8080:8080 portfolio-v2:local
+docker run --rm -p 8080:80 portfolio-v2:local
 ```
+
+Open `http://localhost:8080/`. The image serves the built site with Nginx.
 
 ## Testing
 
 ```bash
 npm test
 ```
+
+Tests run with Karma and require Chrome.
 
 ## Deployment
 
