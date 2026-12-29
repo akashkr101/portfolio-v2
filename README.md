@@ -1,27 +1,46 @@
-# Portfolio
+# Portfolio V2
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.6.
+A responsive Angular portfolio application enhanced with Docker, Kubernetes, Jenkins, and CI/CD deployment patterns.
 
-## Development server
+## Features
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- Angular 17 standalone application
+- Responsive portfolio sections
+- Docker multi-stage build
+- Kubernetes deployment configuration
+- Jenkins pipeline for local deployment workflows
+- Server-side rendering support
 
-## Code scaffolding
+## Local Development
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+```bash
+npm ci
+npm start
+```
 
-## Build
+Open `http://localhost:4200/`.
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## Production Build
 
-## Running unit tests
+```bash
+npm run build
+```
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+Build artifacts are written to `dist/`.
 
-## Running end-to-end tests
+## Docker
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+```bash
+docker build -t portfolio-v2:local .
+docker run --rm -p 8080:8080 portfolio-v2:local
+```
 
-## Further help
+## Testing
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+```bash
+npm test
+```
+
+## Deployment
+
+The repository includes Docker, Kubernetes, Jenkins, and workflow configuration examples. Review the files under `docker/`, `jenkins/`, and `.github/workflows/` before configuring a remote environment.
